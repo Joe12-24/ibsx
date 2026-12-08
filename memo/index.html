@@ -308,7 +308,34 @@ document.getElementById("importFile").addEventListener("change", function () {
   reader.readAsText(f);
   this.value = "";
 });
+
+function importFromHash() {
+  if (!location.hash || location.hash.indexOf("#import=") !== 0) return;
+  try {
+    var b64 = location.hash.slice(8).replace(/-/g, "+").replace(/_/g, "/");
+    while (b64.length % 4) { b64 += "="; }
+    var bin = atob(b64);
+    var bytes = new Uint8Array(bin.length);
+    for (var i = 0; i < bin.length; i++) { bytes[i] = bin.charCodeAt(i); }
+    var data = JSON.parse(new TextDecoder("utf-8").decode(bytes));
+    if (!Array.isArray(data)) return;
+    var added = 0;
+    for (var j = 0; j < data.length; j++) {
+      var d = data[j];
+      if (!d || d.body == null) continue;
+      var exists = false;
+      for (var k = 0; k < memos.length; k++) { if (memos[k].title === String(d.title || "")) { exists = true; break; } }
+      if (exists) continue;
+      memos.push({ id: uid(), title: String(d.title || "未命名"), tag: String(d.tag || "记录"), body: String(d.body), pinned: !!d.pinned, updated: Number(d.updated) || Date.now() });
+      added++;
+    }
+    if (added > 0) { save(); }
+    try { history.replaceState(null, "", location.pathname + location.search); } catch (e) {}
+    if (added > 0) { setTimeout(function () { toast("已导入 " + added + " 条备忘"); }, 300); }
+  } catch (e) {}
+}
 load();
+importFromHash();
 render();
 </script>
 </body>
