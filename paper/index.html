@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>不烧心白皮书 v1.1 · 草案</title>
+<title>不烧心白皮书 v1.2 · 草案</title>
 <link rel="icon" type="image/svg+xml" href="../logo.svg">
 <style>
 :root{--bg:#FFF7F0;--card:#FFFFFF;--ink:#2B2118;--sub:#8A7A6B;--red:#C22E1F;--redbg:#FDECEA;--amber:#B7791F;--amberbg:#FEF3D8;--green:#1E7D4F;--greenbg:#E6F4EC;--blue:#2563EB;--bluebg:#E8EFFD;--line:#F0E2D3;--radius:16px}
@@ -49,17 +49,18 @@ li{margin:4px 0}
 <img class="logo" src="../logo.svg" alt="不烧心 logo">
 <div>
 <h1>不烧心白皮书</h1>
-<div class="tag">第一版 · 草案 v1.1 · 含修订记录</div>
+<div class="tag">第一版 · 草案 v1.2 · 含修订记录</div>
 </div>
 </header>
-<div class="slogan">把话说清 · 把账算明 · 把事负责到底。<a href="../">← 回首页</a> · <a href="../manual/">人类手册</a> · <a href="../design/">小程序设计图</a></div>
-<div class="sec" style="font-size:21px">《不烧心白皮书》第一版（草案 v1.1，待发起人审定）</div>
+<div class="slogan">把话说清 · 把账算明 · 把事负责到底。<a href="../">← 回首页</a> · <a href="../manual/">人类手册</a> · <a href="../design/">设计图</a> · <a href="../legal/">声明</a></div>
+<div class="sec" style="font-size:21px">《不烧心白皮书》第一版（草案 v1.2，待发起人审定）</div>
 <div class="card"><div class="c-body"><b>发起人：高举 · 2026 年 12 月 · ibsx.cn</b></div></div>
 <div class="sec">修订记录（改口留痕）</div>
 <div class="card"><div class="c-small" style="line-height:1.9">
 版本 · 日期 · 改了什么 · 谁提的<br>
 v1 · 2026-12-09 · 初稿九节 · Muse 起草<br>
 v1.1 · 2026-12-09 · 定位补强：只收真实生活问题与人生经验，不做百科式机械问答；额度定版为每周提问 3 次、回答 3 次，被采纳 +1 次；新增信用点与积分双账定义；新增悬赏与共建奖金池；新增等级与领域代言资格（与信用挂钩，差评降信用、取消资格）；互动定版：赞同即「对我有用」 · 高举<br>
+v1.2 · 2026-12-09 · 有效期改为作者自选（定期或长期有效），不再一刀切；新增推荐原则：按有用与可信排序、不按付费；合规扩写：发布时 AI 审核 + 发布后巡审，医疗/安全/法律类强制实名署名与免责声明；新增版权与爬取政策（禁 AI 训练抓取，API 须签约） · 高举<br>
 </div>
 <div class="sec">一、为什么有这份白皮书</div>
 <div class="card"><div class="c-body">日常生活的烧心事，翻来覆去只有三种：</div></div>
@@ -106,7 +107,7 @@ v1.1 · 2026-12-09 · 定位补强：只收真实生活问题与人生经验，�
 <li><b>机器初筛</b>：查重、查格式、查参数完整性。</li>
 <li><b>双人复核、押信用</b>：两名够等级的复核人独立核对（医疗、安全类三人）；复核人押自己的信用点，答案日后被推翻，复核人一起扣分。</li>
 <li><b>试行期</b>：先以「试行」上线，人人可提交反例；无有效反例才转「认证」。</li>
-<li><b>版本与保质期</b>：每条答案有版本号与到期日；到期前 30 天、7 天提醒署名人复核，逾期自动降级为「待复核」，接口同步标注。每次改动做哈希存证——改口记录删不掉，但内容永远可以纠错更新。</li>
+<li><b>版本与有效期</b>：每条答案有版本号。有效期由作者自选——时效性强的内容选定期（到期前 30 天、7 天提醒复核，逾期自动降级为「待复核」，接口同步标注）；经得起时间的经验可选「长期有效」，但纳入年度抽检，抽检不过同样降级。每次改动做哈希存证——改口记录删不掉，但内容永远可以纠错更新。</li>
 </ul></div>
 <div class="card"><div class="c-body">我们不用区块链投票定对错：链只能证明记录没被改，证明不了答案是对的。对错靠证据，靠有人拿信用背书。</div></div>
 <div class="sec">五·五、悬赏：难题可以加价</div>
@@ -140,14 +141,16 @@ v1.1 · 2026-12-09 · 定位补强：只收真实生活问题与人生经验，�
 <li>厂商接口开放；</li>
 <li>扩展到理发、食物、医药等更多行业——每个行业都执行同一套采信机制。</li>
 </ul></div>
-<div class="sec">九、边界</div>
+<div class="sec">九、合规、审核与边界</div>
 <div class="card"><ul>
-<li>医疗、安全等高风险类目提高复核门槛，必要时只收录有权威出处的答案；</li>
-<li>全部用户内容过内容安全审核后才展示；</li>
+<li>全部问答执行双审：发布时先过 AI 审核（违法违规、广告、灌水当场拦下），发布后持续巡审加用户举报，被推翻或违规的内容随时下架并留痕；</li>
+<li>医疗、安全、法律等高风险类目：提高复核门槛，必要时只收录有权威出处的答案；且必须实名署名并附免责声明——仅供参考，不构成医疗或法律建议；</li>
+<li>推荐排序只看「有用」和「可信」（参考短视频平台的兴趣推荐，但负反馈与信用加权，左滑不感兴趣会真实降权），永远不按付费排序；</li>
+<li>本站内容版权归署名人，禁止复制与抓取训练，AI 爬虫禁入；厂商调用必须签约走授权接口；</li>
 <li>不做诱导分享，不卖用户数据，不接软文。</li>
 </ul></div>
 <div class="card"><div class="c-body"><b>这份白皮书本身也执行不烧心的规矩：有版本号、有改口记录。v1 是草案，欢迎指错，指错被采纳，同样记贡献。</b></div></div>
-<footer>ibsx.cn/paper/ · 白皮书 v1.1 草案 · 指错被采纳同样记贡献</footer>
+<footer>ibsx.cn/paper/ · 白皮书 v1.2 草案 · 内容版权归署名人，禁止抓取训练 · <a href="../legal/">版权与免责</a></footer>
 </div>
 </body>
 </html>
