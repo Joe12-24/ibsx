@@ -1,0 +1,32 @@
+# ibsx.cn robots policy
+# 搜索引擎可以收录公开页面；AI 训练爬虫与批量抓取一律禁止。
+# 内容版权归署名人所有，未经授权禁止复制、抓取与用于模型训练。
+# API 接入与内容合作请见 https://ibsx.cn/legal/
+
+User-agent: GPTBot
+Disallow: /
+
+User-agent: ChatGPT-User
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: Bytespider
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: Meta-ExternalAgent
+Disallow: /
+
+User-agent: cohere-ai
+Disallow: /
+
+User-agent: *
+Allow: /
+Disallow: /design/
