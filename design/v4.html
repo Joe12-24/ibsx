@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>人类手册小程序 · 设计图 v4</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:#e9e6df;color:#22302a;padding:28px 12px 48px}
+h1{font-size:22px;text-align:center}
+.sub{text-align:center;color:#6d766f;font-size:13px;margin:8px auto 24px;max-width:880px;line-height:1.7}
+.row{display:flex;flex-wrap:wrap;gap:26px;justify-content:center;max-width:1500px;margin:0 auto}
+.phone{width:274px;background:#fbf9f4;border-radius:36px;border:1px solid #d8d2c4;box-shadow:0 12px 32px rgba(60,50,20,0.13);overflow:hidden}
+.status{display:flex;justify-content:space-between;padding:10px 18px 2px;font-size:11px;color:#55605a;font-weight:600}
+.capsule{border:1px solid #ddd6c6;border-radius:999px;padding:1px 10px;font-weight:400}
+.p-head{padding:8px 16px 10px}
+.p-title{font-size:17px;font-weight:800}
+.p-cap{font-size:11px;color:#8b928a;margin-top:2px}
+.p-body{padding:6px 14px 16px;min-height:446px}
+.p-tab{display:flex;border-top:1px solid #eae4d4;background:#fff}
+.p-tab span{flex:1;text-align:center;font-size:11px;color:#9aa196;padding:9px 0 11px}
+.p-tab .on{color:#0e7a4f;font-weight:800}
+.cap{text-align:center;font-size:13px;color:#4a5561;margin-top:12px;font-weight:600;max-width:274px}
+.search{background:#fff;border:1px solid #e3ddcd;border-radius:999px;padding:9px 14px;font-size:12px;color:#a09a89}
+.chips{margin:10px 0 2px;white-space:nowrap;overflow:hidden}
+.chip{display:inline-block;background:#fff;border:1px solid #e3ddcd;color:#66707c;font-size:11px;border-radius:999px;padding:4px 10px;margin:0 5px 6px 0}
+.chip.on{background:#0e7a4f;border-color:#0e7a4f;color:#fff;font-weight:700}
+.deck{position:relative;margin-top:12px}
+.deckback{position:absolute;left:8px;right:8px;top:10px;height:100%;background:#f1ecdd;border-radius:20px;border:1px solid #e7e0cd}
+.bigcard{position:relative;background:#fff;border-radius:20px;padding:18px 15px;border:1px solid #e7e0cd;min-height:288px;box-shadow:0 4px 14px rgba(60,50,20,0.06)}
+.cat{display:inline-block;font-size:10px;font-weight:700;border-radius:6px;padding:2px 8px;color:#fff;background:#3f7fbf}
+.cat.body{background:#c2543a}
+.cat.kid{background:#7a5fb0}
+.badge{display:inline-block;background:#0e7a4f;color:#fff;font-size:10px;border-radius:6px;padding:2px 7px;margin-right:5px;vertical-align:1px}
+.badge.t{background:#e8a13a}
+.q-t{font-size:16.5px;font-weight:800;line-height:1.5;margin-top:8px}
+.q-a{font-size:12.5px;color:#43505d;line-height:1.75;margin-top:8px}
+.q-m{font-size:10px;color:#a09a89;margin-top:10px;line-height:1.6}
+.usebar{display:flex;align-items:center;gap:8px;margin-top:14px}
+.usebtn{background:#0e7a4f;color:#fff;font-size:12px;font-weight:700;border-radius:999px;padding:8px 16px}
+.usenum{font-size:11px;color:#8b928a}
+.swipehint{text-align:center;font-size:11px;color:#a09a89;margin-top:12px;line-height:1.8}
+.grid2{display:flex;gap:8px;margin-top:10px}
+.act{flex:1;text-align:center;background:#fff;border:1px solid #0e7a4f;color:#0e7a4f;font-size:12px;font-weight:700;border-radius:12px;padding:10px 0}
+.act.fill{background:#0e7a4f;color:#fff}
+.evi{background:#f4f1e6;border-radius:12px;padding:10px 12px;font-size:11px;color:#6d6455;line-height:1.7;margin-top:10px}
+.cmt{background:#fff;border:1px solid #e7e0cd;border-radius:12px;padding:9px 12px;margin-top:8px;font-size:12px;color:#43505d;line-height:1.6}
+.cmt b{color:#22302a}
+.quota{background:#fff;border:1px solid #e7e0cd;border-radius:14px;padding:12px;font-size:12px;color:#43505d;line-height:1.7}
+.dots{font-size:15px;letter-spacing:3px;color:#0e7a4f}
+.dots .off{color:#ddd6c6}
+.field{background:#fff;border:1px solid #e3ddcd;border-radius:12px;padding:11px 12px;font-size:12px;color:#a09a89;margin-top:10px;line-height:1.6}
+.field b{color:#43505d}
+.step{display:inline-block;background:#0e7a4f;color:#fff;font-size:10px;border-radius:50%;width:16px;height:16px;line-height:16px;text-align:center;margin-right:5px}
+.btn{display:block;text-align:center;background:#0e7a4f;color:#fff;font-size:13px;font-weight:700;border-radius:999px;padding:11px 0;margin-top:12px}
+.seg{display:flex;background:#efe9da;border-radius:999px;padding:3px;margin-top:2px}
+.seg span{flex:1;text-align:center;font-size:11px;padding:6px 0;border-radius:999px;color:#6d766f}
+.seg .on{background:#fff;color:#22302a;font-weight:800;box-shadow:0 1px 4px rgba(60,50,20,0.12)}
+.poolbar{background:#e7e0cd;border-radius:999px;height:9px;margin-top:9px;overflow:hidden}
+.poolbar i{display:block;background:#e8a13a;height:9px}
+.stat{display:flex;gap:10px;margin-top:10px}
+.statbox{flex:1;background:#fff;border:1px solid #e7e0cd;border-radius:14px;padding:11px 0;text-align:center}
+.statnum{font-size:20px;font-weight:800;color:#0e7a4f}
+.statnum.cred{color:#b7791f}
+.statlab{font-size:10px;color:#8b928a;margin-top:2px}
+.levelcard{background:#22302a;border-radius:16px;padding:14px;color:#f2eee2;margin-top:10px}
+.levelcard .lt{font-size:14px;font-weight:800}
+.levelcard .lm{font-size:11px;color:#b9beb2;margin-top:4px;line-height:1.6}
+.progress{background:#46524b;border-radius:999px;height:7px;margin-top:9px;overflow:hidden}
+.progress i{display:block;background:#7fc79b;height:7px}
+.list{background:#fff;border:1px solid #e7e0cd;border-radius:12px;margin-top:10px;padding:4px 13px}
+.list div{font-size:12px;padding:9px 0;border-bottom:1px solid #f2eee2;color:#43505d}
+.list div:last-child{border-bottom:none}
+.note{font-size:11px;color:#a09a89;line-height:1.6;margin-top:10px}
+</style>
+</head>
+<body>
+<h1>人类手册 · 微信小程序设计图 v4</h1>
+<div class="sub">对应文档：白皮书 v1.2 · PRD v1.1 ｜ 本版变化（高举 12-09 提出）：①有效期改为作者自选——卡面出现两种形态：「有效期至…」与「长期有效 · 每年抽检」②医疗/安全类卡片固定带署名与免责条 ③其余与 v3 一致。旧版在版本索引里可回看。</div>
+<div class="row">
+
+<div>
+<div class="phone">
+<div class="status"><span>9:41</span><span class="capsule">··· ⊙</span></div>
+<div class="p-head"><div class="p-title">人类手册</div><div class="p-cap">真问题 · 真经验 · 有人负责</div></div>
+<div class="p-body">
+<div class="search">搜一搜：停车、胎压、皮肤干……</div>
+<div class="chips"><span class="chip on">全部</span><span class="chip">嘴</span><span class="chip">身</span><span class="chip">家</span><span class="chip">路</span><span class="chip">娃</span><span class="chip">事</span><span class="chip">活</span><span class="chip">心</span></div>
+<div class="deck"><div class="deckback"></div>
+<div class="bigcard"><span class="cat">路 · 出行</span> <span class="badge">已认证</span><div class="q-t">电动车续航突然变短，先查什么？</div><div class="q-a">先查胎压，再查电池。胎压低于标准值 20%，续航能掉 10% 以上；气温每降 10℃，铅酸电池可用容量约降 8%。顺序反了，就会花冤枉钱换电池。</div><div class="usebar"><span class="usebtn">对我有用</span><span class="usenum">128 人觉得有用 · 署名 高举 · 有效期至 2027-06</span></div></div>
+</div>
+<div class="swipehint">↑ 上滑 · 下一张<br>右滑收藏 ☆ · 左滑不感兴趣</div>
+</div>
+<div class="p-tab"><span class="on">手册</span><span>提问</span><span>帮一把</span><span>我的</span></div>
+</div>
+<div class="cap">① 首页 · 叠卡刷流</div>
+</div>
+
+<div>
+<div class="phone">
+<div class="status"><span>9:41</span><span class="capsule">··· ⊙</span></div>
+<div class="p-head"><div class="p-title">卡片详情</div><div class="p-cap">答案、证据、讨论都在这一页</div></div>
+<div class="p-body">
+<div class="bigcard" style="min-height:0"><span class="cat">路 · 出行</span> <span class="badge">已认证</span><div class="q-t" style="font-size:14.5px">电动车续航突然变短，先查什么？</div><div class="q-a">先查胎压，再查电池……（全文）标准胎压看车身贴纸，一般 2.5–3.0 bar；打气泵十几块，换电池几百块，先便宜后贵。</div><div class="evi">证据：胎压-续航对照实测 · 2 人验证过<br>版本 v1 · 改口记录：无 · 长期有效（作者自选 · 每年抽检）</div></div>
+<div class="grid2"><span class="act fill">对我有用 · 128</span><span class="act">转发卡片</span></div>
+<div class="grid2"><span class="act">补充答案</span><span class="act">我有反例</span><span class="act">我没看懂</span></div>
+<div class="cmt"><b>讨论（每人最多 3 条）</b></div>
+<div class="cmt"><b>李**</b>：补充一句，老年代步车胎压打到 2.8 最稳。</div>
+<div class="cmt"><b>高举</b>（作者）：已并进补充区，谢谢。</div>
+</div>
+<div class="p-tab"><span class="on">手册</span><span>提问</span><span>帮一把</span><span>我的</span></div>
+</div>
+<div class="cap">② 卡片详情 · 证据框独立</div>
+</div>
+
+<div>
+<div class="phone">
+<div class="status"><span>9:41</span><span class="capsule">··· ⊙</span></div>
+<div class="p-head"><div class="p-title">提问</div><div class="p-cap">机会有限，想好了再问</div></div>
+<div class="p-body">
+<div class="quota">本周提问机会 <span class="dots">●●●</span> 剩 3 次<br>本周回答机会 <span class="dots">●●<span class="off">●</span></span> 剩 2 次<br>被采纳 +1 次 · 额度靠贡献赚，不卖</div>
+<div class="field"><span class="step">1</span><b>你遇到了什么事？</b><br>例：去省人民医院看病，车根本停不进去，怎么办？</div>
+<div class="field"><span class="step">2</span><b>背景说清楚</b><br>在哪、什么时候、已经试过什么——场景越清，答案越准。</div>
+<div class="field"><span class="step">3</span><b>选个分类</b><br>嘴 / 身 / 家 / 路 / 娃 / 事 / 活 / 心</div>
+<span class="btn">发出去（用 1 次机会）</span>
+<div class="note">发之前先搜一下：已有同样的问题，直接看答案，不花机会。</div>
+</div>
+<div class="p-tab"><span>手册</span><span class="on">提问</span><span>帮一把</span><span>我的</span></div>
+</div>
+<div class="cap">③ 提问 · 三步式 + 额度圆点</div>
+</div>
+
+<div>
+<div class="phone">
+<div class="status"><span>9:41</span><span class="capsule">··· ⊙</span></div>
+<div class="p-head"><div class="p-title">帮一把</div><div class="p-cap">大家的问题，大家一起解决</div></div>
+<div class="p-body">
+<div class="seg"><span class="on">还没答案</span><span>看看对不对</span><span>试用中</span></div>
+<div class="cmt"><b>冲锋衣洗完不防水了，是坏了吗？</b><br><span style="color:#a09a89;font-size:11px">提问 王** · 通勤场景 · 还剩 2 天 · 我来答</span></div>
+<div class="cmt"><b>去医院看病，车停哪最省事？</b><br><span style="color:#a09a89;font-size:11px">提问 刘** · 郑州 · 已有 1 个回答待确认</span></div>
+<div class="cmt"><b>婴儿床围栏间距多少才安全？</b><br><span style="color:#a09a89;font-size:11px">提问 陈** · 新手爸妈 · 还剩 3 天</span></div>
+<div class="note">切换上面三个签，可以给新答案点「我验证过」（要押信用，答错了一起扣），也可以给试用中的答案提反例、补背景、补细节——被采纳都记贡献。</div>
+</div>
+<div class="p-tab"><span>手册</span><span>提问</span><span class="on">帮一把</span><span>我的</span></div>
+</div>
+<div class="cap">④ 帮一把 · 三签切换</div>
+</div>
+
+<div>
+<div class="phone">
+<div class="status"><span>9:41</span><span class="capsule">··· ⊙</span></div>
+<div class="p-head"><div class="p-title">悬赏</div><div class="p-cap">难题加价，大家一起凑答案</div></div>
+<div class="p-body">
+<div class="bigcard" style="min-height:0"><span class="cat body">身 · 身体</span> <span class="badge t">悬赏中</span><div class="q-t" style="font-size:14.5px">鱼鳞皮肤、干燥掉皮，到底怎么解决？</div><div class="q-a">提问者投 100 积分，23 人加注。答案被收录后，奖金分给答题的人和验证的人。</div><div class="poolbar"><i style="width:65%"></i></div><div class="q-m">奖金池 260 积分 · 目标 400 · 还剩 5 天</div></div>
+<div class="grid2"><span class="act fill">我来答</span><span class="act">加注 10 积分</span></div>
+<div class="cmt"><b>进行中</b>：医院停车攻略（路）· 90 积分</div>
+<div class="cmt"><b>已结算</b>：月嫂面试要问哪几句（娃）· 180 积分已分完，全程可查</div>
+<div class="evi">医疗类卡片固定规矩：实名署名 + 「仅供参考，不构成医疗建议」免责条，发布先 AI 审、再人工核。</div><div class="note">加钱买不到「直接算对」，只能让更多人认真来答。悬赏二期开启，本屏先占位。</div>
+</div>
+<div class="p-tab"><span>手册</span><span>提问</span><span class="on">帮一把</span><span>我的</span></div>
+</div>
+<div class="cap">⑤ 悬赏 · 奖金池进度</div>
+</div>
+
+<div>
+<div class="phone">
+<div class="status"><span>9:41</span><span class="capsule">··· ⊙</span></div>
+<div class="p-head"><div class="p-title">我的</div><div class="p-cap">两本账，都在明处</div></div>
+<div class="p-body">
+<div class="levelcard"><div class="lt">靠谱人 · 高举</div><div class="lm">信用 128 / 300 到「行家」· 行家满 90 天可解锁代言资格</div><div class="progress"><i style="width:43%"></i></div></div>
+<div class="stat"><div class="statbox"><div class="statnum cred">128</div><div class="statlab">信用点 · 决定资格</div></div><div class="statbox"><div class="statnum">360</div><div class="statlab">积分 · 决定分红</div></div></div>
+<div class="note" style="margin-top:8px">信用是名：靠谱攒、失信掉，不能买。积分是钱：靠贡献攒，能投悬赏、能分红。</div>
+<div class="list"><div>我的卡片（3）· 我的悬赏（1）</div><div>代言资格：未解锁（限自己领域）</div><div>改口记录（0）· 两本账流水</div></div>
+<div class="list"><div>本月激励池：有收益后开启，按积分分</div><div>分配规则：《不烧心白皮书》第六条</div></div>
+</div>
+<div class="p-tab"><span>手册</span><span>提问</span><span>帮一把</span><span class="on">我的</span></div>
+</div>
+<div class="cap">⑥ 我的 · 等级黑卡 + 双账</div>
+</div>
+
+</div>
+</body>
+</html>
