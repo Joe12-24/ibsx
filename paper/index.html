@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>不烧心白皮书 v1 · 草案</title>
+<link rel="icon" type="image/svg+xml" href="../logo.svg">
+<style>
+:root{--bg:#FFF7F0;--card:#FFFFFF;--ink:#2B2118;--sub:#8A7A6B;--red:#C22E1F;--redbg:#FDECEA;--amber:#B7791F;--amberbg:#FEF3D8;--green:#1E7D4F;--greenbg:#E6F4EC;--blue:#2563EB;--bluebg:#E8EFFD;--line:#F0E2D3;--radius:16px}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+body{font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink);padding-bottom:40px;font-size:15px;line-height:1.6}
+.wrap{padding:18px 14px;max-width:680px;margin:0 auto}
+.hero{text-align:center;padding:22px 10px 8px}
+.logo{width:92px;height:92px;border-radius:22px}
+.brand{font-size:34px;font-weight:900;letter-spacing:6px;margin-top:10px}
+.en{font-size:13px;color:var(--sub);letter-spacing:3px;margin-top:2px}
+.tagline{font-size:14px;color:var(--sub);margin-top:4px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:14px;margin-bottom:12px}
+.card-red{background:var(--redbg);border-color:#F5C6C0}
+.card-green{background:var(--greenbg);border-color:#BFE3CE}
+.c-title{font-size:16.5px;font-weight:800;margin-bottom:6px}
+.c-small{font-size:12.5px;color:var(--sub)}
+ul{padding-left:19px}
+li{margin:4px 0}
+.sec{font-size:18px;font-weight:800;margin:20px 0 10px}
+.rule{display:flex;gap:10px;margin:9px 0;align-items:flex-start}
+.rule-n{flex:0 0 auto;width:24px;height:24px;border-radius:50%;background:var(--red);color:#fff;font-size:13px;font-weight:800;display:flex;align-items:center;justify-content:center;margin-top:1px}
+.flex1{flex:1}
+.biz{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:14px;margin-bottom:10px;text-decoration:none;color:var(--ink)}
+.biz-ico{font-size:30px;flex:0 0 auto;width:52px;height:52px;display:flex;align-items:center;justify-content:center;background:var(--bg);border-radius:14px;border:1px solid var(--line)}
+.biz-name{font-size:16.5px;font-weight:800}
+.biz-desc{font-size:12.5px;color:var(--sub)}
+.biz-arrow{margin-left:auto;color:var(--sub);font-size:18px;flex:0 0 auto}
+.pill{display:inline-block;border-radius:999px;padding:2px 10px;font-size:12px;font-weight:700;margin-left:6px;vertical-align:2px}
+.pill-on{background:var(--green);color:#fff}
+.pill-draft{background:var(--amberbg);border:1px solid #EBD9A0;color:var(--amber)}
+.pill-soon{background:#fff;border:1px solid var(--line);color:var(--sub)}
+.qa{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:14px;margin-bottom:10px}
+.qa-q{font-size:16px;font-weight:800}
+.qa-a{margin-top:4px}
+.qa-meta{font-size:12px;color:var(--sub);margin-top:8px;border-top:1px dashed var(--line);padding-top:7px}
+.badge{display:inline-block;background:var(--green);color:#fff;border-radius:6px;padding:0 7px;font-size:11.5px;font-weight:700;margin-right:6px;vertical-align:1px}
+.note{font-size:12.5px;color:var(--sub);background:#FFFDF9;border:1px dashed #D8C6B2;border-radius:10px;padding:9px 11px;margin-top:8px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<img class="logo" src="../logo.svg" alt="不烧心 logo">
+<div>
+<h1>不烧心白皮书</h1>
+<div class="tag">第一版 · 草案 · 待审定</div>
+</div>
+</header>
+<div class="slogan">把话说清 · 把账算明 · 把事负责到底。<a href="../">← 回首页</a> · <a href="../manual/">人类手册</a></div>
+<div class="sec" style="font-size:21px">《不烧心白皮书》第一版（草案 v1，待发起人审定）</div>
+<div class="card"><div class="c-body"><b>发起人：高举 · 2026 年 12 月 · ibsx.cn</b></div></div>
+<div class="sec">一、为什么有这份白皮书</div>
+<div class="card"><div class="c-body">日常生活的烧心事，翻来覆去只有三种：</div></div>
+<div class="card"><ul>
+<li><b>说了白说</b>——需求讲了没人确认，理发师把「渐变」推成 1.93 毫米，月嫂按自己的经验喂孩子，剪下去、喂下去，都不可逆。</li>
+<li><b>该透明不透明</b>——电动车续航缩水，商家只想卖你新电池，不告诉你先查胎压；衣服只标「高科技面料」，不给成分和参数。</li>
+<li><b>没人负责到底</b>——医生一句「没见过」就完事，不查团队、不留记录；出了问题找不到人，改了口也无据可查。</li>
+</ul></div>
+<div class="card"><div class="c-body">不烧心要做的，就是把这三件事反过来：<b>把话说清、把账算明、把事负责到底。</b></div></div>
+<div class="sec">二、主张</div>
+<div class="card"><ul>
+<li>需求先确认，不可逆的操作必须二次确认；</li>
+<li>参数透明：给定义、给单位、给测量条件，不给营销词；</li>
+<li>过程留痕：谁说的、什么时候说的、后来改没改口，全部可查；</li>
+<li>价值按真实贡献算，不按头衔和嗓门算；</li>
+<li>推荐零收益：推荐什么都不拿回扣，这是信任的地基。</li>
+</ul></div>
+<div class="sec">三、第一个产品：人类手册</div>
+<div class="card"><div class="c-body">一本所有人共建、认证过的生活问答手册。它是知乎的骨（一问一个标准答案，答案有主人）、小红书的肉（真实测、图文实证）、抖音的证据（短视频留痕）。</div></div>
+<div class="card"><ul>
+<li>每个问题最终只收一个标准答案，做成卡片，一眼能用；</li>
+<li>查询对公众永远免费；</li>
+<li>收入来自 AI 个性化问答、企业与大模型厂商的接口调用；</li>
+<li>首发端为微信小程序（好转发、离人近），网站 ibsx.cn 为总门户。</li>
+</ul></div>
+<div class="sec">四、运行规则：机会有限，信用值钱</div>
+<div class="card"><ul>
+<li>每人每周提问、答题都有固定额度，用完等下周——逼所有人想好了再开口；</li>
+<li>答案被录用，才记积分和信用点；没被录用不惩罚，下周再来；</li>
+<li>信用点决定额度、排序和复核资格：确认权只给同等级或更高等级的人，乱确认要赔信用；</li>
+<li>积分对应后期分红权，账目按月公开。</li>
+</ul></div>
+<div class="sec">五、采信机制：一条答案凭什么算数</div>
+<div class="card"><ul>
+<li><b>投稿带证据</b>：实测数据、照片、视频或权威出处，参数写明单位与测量条件；无证据不进评审。</li>
+<li><b>机器初筛</b>：查重、查格式、查参数完整性。</li>
+<li><b>双人复核、押信用</b>：两名够等级的复核人独立核对（医疗、安全类三人）；复核人押自己的信用点，答案日后被推翻，复核人一起扣分。</li>
+<li><b>试行期</b>：先以「试行」上线，人人可提交反例；无有效反例才转「认证」。</li>
+<li><b>版本与保质期</b>：每条答案有版本号与到期日；到期前 30 天、7 天提醒署名人复核，逾期自动降级为「待复核」，接口同步标注。每次改动做哈希存证——改口记录删不掉，但内容永远可以纠错更新。</li>
+</ul></div>
+<div class="card"><div class="c-body">我们不用区块链投票定对错：链只能证明记录没被改，证明不了答案是对的。对错靠证据，靠有人拿信用背书。</div></div>
+<div class="sec">六、钱怎么分</div>
+<div class="card"><ul>
+<li>网站有收益后按月公开账目；</li>
+<li>运营方前期只提取收益的 10% 作为工作报酬；</li>
+<li>其余按规则进入创作者激励池，按积分分给提问者、答题者和复核者；</li>
+<li>后期雇人，工资从运营收入中列支，同样公开；</li>
+<li>没有收益的阶段，运营费用由发起人自担，不向用户收费、不卖推荐位。</li>
+</ul></div>
+<div class="card"><div class="c-body">奖励只奖创作（被录用的答案、被认证的实测），不奖转发动作本身——既合微信规则，也合我们的账：钱只流向真贡献。</div></div>
+<div class="sec">七、给大模型厂商的接口</div>
+<div class="card"><div class="c-body">收录的问答对以结构化形式供大模型调用：问题、标准答案、证据、版本号、有效期、信用等级成套给出。过期与待复核会明确标注，让 AI 引用时连「还能信多久」一起带走。厂商付费调用，收入回到第六条的分配池。</div></div>
+<div class="sec">八、路线图</div>
+<div class="card"><ul>
+<li>人类手册小程序上线，跑通提问—答题—复核—收录闭环；</li>
+<li>首批行业线：月子（自有资源验证）、电动车与日常用品（高频刚需）；</li>
+<li>信用与积分体系开放，首批创作者激励结算；</li>
+<li>厂商接口开放；</li>
+<li>扩展到理发、食物、医药等更多行业——每个行业都执行同一套采信机制。</li>
+</ul></div>
+<div class="sec">九、边界</div>
+<div class="card"><ul>
+<li>医疗、安全等高风险类目提高复核门槛，必要时只收录有权威出处的答案；</li>
+<li>全部用户内容过内容安全审核后才展示；</li>
+<li>不做诱导分享，不卖用户数据，不接软文。</li>
+</ul></div>
+<div class="card"><div class="c-body"><b>这份白皮书本身也执行不烧心的规矩：有版本号、有改口记录。v1 是草案，欢迎指错，指错被采纳，同样记贡献。</b></div></div>
+<footer>ibsx.cn/paper/ · 白皮书 v1 草案 · 指错被采纳同样记贡献</footer>
+</div>
+</body>
+</html>
