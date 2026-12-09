@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>人类手册小程序 · 设计图 v1</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:#eceff3;color:#1c2733;padding:28px 12px 48px}
+h1{font-size:22px;text-align:center}
+.sub{text-align:center;color:#66707c;font-size:13px;margin:8px 0 26px}
+.row{display:flex;flex-wrap:wrap;gap:26px;justify-content:center;max-width:1500px;margin:0 auto}
+.phone{width:272px;background:#fff;border-radius:34px;border:1px solid #d4dae1;box-shadow:0 10px 30px rgba(20,40,60,0.10);overflow:hidden}
+.p-head{padding:14px 16px 10px;border-bottom:1px solid #eef1f4}
+.p-title{font-size:16px;font-weight:700}
+.p-cap{font-size:11px;color:#8a94a0;margin-top:2px}
+.p-body{padding:12px 14px 16px;min-height:430px;background:#f7f9fb}
+.p-tab{display:flex;border-top:1px solid #e7ebef;background:#fff}
+.p-tab span{flex:1;text-align:center;font-size:11px;color:#8a94a0;padding:9px 0 11px}
+.p-tab .on{color:#0e7a4f;font-weight:700}
+.cap{text-align:center;font-size:13px;color:#4a5561;margin-top:12px;font-weight:600}
+.search{background:#fff;border:1px solid #e1e6ec;border-radius:999px;padding:8px 14px;font-size:12px;color:#98a2ad}
+.chips{margin:10px 0 4px}
+.chip{display:inline-block;background:#e8f4ee;color:#0e7a4f;font-size:11px;border-radius:999px;padding:4px 10px;margin:0 6px 6px 0}
+.chip.g{background:#eef1f4;color:#66707c}
+.qcard{background:#fff;border-radius:14px;padding:12px 13px;margin-top:10px;border:1px solid #e7ebef}
+.q-t{font-size:14px;font-weight:700;line-height:1.45}
+.q-a{font-size:12px;color:#43505d;line-height:1.6;margin-top:6px}
+.q-m{font-size:10px;color:#98a2ad;margin-top:8px;line-height:1.5}
+.badge{display:inline-block;background:#0e7a4f;color:#fff;font-size:10px;border-radius:6px;padding:2px 7px;margin-right:5px;vertical-align:1px}
+.badge.t{background:#e8a13a}
+.btn{display:block;text-align:center;background:#0e7a4f;color:#fff;font-size:13px;font-weight:700;border-radius:999px;padding:11px 0;margin-top:12px}
+.btn.ghost{background:#fff;color:#0e7a4f;border:1px solid #0e7a4f}
+.quota{background:#fff7e8;border:1px solid #f0dcb2;border-radius:12px;padding:10px 12px;font-size:12px;color:#7a5a14;line-height:1.6}
+.field{background:#fff;border:1px solid #e1e6ec;border-radius:12px;padding:11px 12px;font-size:12px;color:#98a2ad;margin-top:10px;line-height:1.6}
+.field b{color:#43505d}
+.stat{display:flex;gap:10px;margin-top:10px}
+.statbox{flex:1;background:#fff;border:1px solid #e7ebef;border-radius:12px;padding:10px 0;text-align:center}
+.statnum{font-size:19px;font-weight:800;color:#0e7a4f}
+.statlab{font-size:10px;color:#8a94a0;margin-top:2px}
+.list{background:#fff;border:1px solid #e7ebef;border-radius:12px;margin-top:10px;padding:4px 13px}
+.list div{font-size:12px;padding:9px 0;border-bottom:1px solid #f0f3f6;color:#43505d}
+.list div:last-child{border-bottom:none}
+.note{font-size:11px;color:#8a94a0;line-height:1.6;margin-top:10px}
+</style>
+</head>
+<body>
+<h1>人类手册 · 微信小程序设计图 v1</h1>
+<div class="sub">草图阶段：先定信息结构和规矩的位置，视觉细节后修。五屏：首页 / 答案卡 / 提问 / 复核台 / 我的</div>
+<div class="row">
+
+<div>
+<div class="phone">
+<div class="p-head"><div class="p-title">人类手册</div><div class="p-cap">不烧心 · 认证过的生活问答</div></div>
+<div class="p-body">
+<div class="search">搜问题：胎压、坐月子、静电……</div>
+<div class="chips"><span class="chip">电动车</span><span class="chip">月子</span><span class="chip">穿衣</span><span class="chip g">理发</span><span class="chip g">家电</span></div>
+<div class="qcard"><div class="q-t">电动车续航突然变短，先查什么？</div><div class="q-a">先查胎压，再查电池。胎压低 20%，续航能掉 10% 以上……</div><div class="q-m"><span class="badge">已认证</span>署名 高举 · 有效期至 2027-06 · v1</div></div>
+<div class="qcard"><div class="q-t">冬天脱毛衣静电噼里啪啦，怎么破？</div><div class="q-a">先摸墙放电再脱；室内湿度保持 40%–60%……</div><div class="q-m"><span class="badge">已认证</span>署名 高举 · 有效期至 2027-06 · v1</div></div>
+<div class="qcard"><div class="q-t">理发说「渐变」，怎么把参数说清？</div><div class="q-a">最低点几毫米、过渡从哪开始、顶部留多长，动剪前对齐……</div><div class="q-m"><span class="badge t">试行中</span>署名 高举 · 可提交反例</div></div>
+</div>
+<div class="p-tab"><span class="on">手册</span><span>提问</span><span>复核台</span><span>我的</span></div>
+</div>
+<div class="cap">① 首页 · 认证卡片流</div>
+</div>
+
+<div>
+<div class="phone">
+<div class="p-head"><div class="p-title">答案卡</div><div class="p-cap">一问 · 一个标准答案</div></div>
+<div class="p-body">
+<div class="qcard" style="margin-top:0"><div class="q-t">电动车续航突然变短，先查什么？</div><div class="q-a">先查胎压，再查电池。胎压低于标准值 20%，续航能掉 10% 以上；气温每降 10℃，铅酸电池可用容量约降 8%。顺序反了，就会花冤枉钱换电池。<br><br>标准胎压看车身贴纸或说明书，一般 2.5–3.0 bar；打气泵十几块，换电池几百块，先便宜后贵。</div><div class="q-m"><span class="badge">已认证</span>v1 · 署名 高举<br>证据：胎压-续航对照实测 · 复核 2 人（信用已押）<br>有效期至 2027-06-07 · 改口记录：无</div></div>
+<span class="btn">转发这张卡</span>
+<span class="btn ghost">这条不对 · 提交反例</span>
+<div class="note">转发不发钱；你的反例若被采纳，记贡献积分。答案过期会自动标注「待复核」。</div>
+</div>
+<div class="p-tab"><span class="on">手册</span><span>提问</span><span>复核台</span><span>我的</span></div>
+</div>
+<div class="cap">② 答案详情 · 证据与保质期</div>
+</div>
+
+<div>
+<div class="phone">
+<div class="p-head"><div class="p-title">提问</div><div class="p-cap">机会有限，想好了再问</div></div>
+<div class="p-body">
+<div class="quota">本周提问额度 <b>2</b> 次 · 已用 0 次<br>额度每周一刷新，不累积。问题被收录，你记贡献积分。</div>
+<div class="field"><b>问题标题</b><br>例：婴儿床围栏的栏杆间距多少才安全？</div>
+<div class="field"><b>背景与场景</b><br>在哪用、给谁用、已经试过什么……写清场景，答案才准。</div>
+<div class="field"><b>你希望答案给到什么程度</b><br>给参数 / 给步骤 / 给判断标准</div>
+<span class="btn">提交问题（用 1 次额度）</span>
+<div class="note">重复问题会被合并到已有卡片，不浪费你的额度——提交前先搜一下。</div>
+</div>
+<div class="p-tab"><span>手册</span><span class="on">提问</span><span>复核台</span><span>我的</span></div>
+</div>
+<div class="cap">③ 提问 · 周额度</div>
+</div>
+
+<div>
+<div class="phone">
+<div class="p-head"><div class="p-title">复核台</div><div class="p-cap">答题与确认，都记在信用账上</div></div>
+<div class="p-body">
+<div class="quota">本周答题额度 <b>3</b> 次 · 复核资格：信用 ≥ 100（你 128 ✓）<br>复核要押信用：答案被推翻，复核人一起扣分。</div>
+<div class="qcard"><div class="q-t">待答：冲锋衣洗完不防水了，是坏了吗？</div><div class="q-m">提问人 王** · 场景：通勤 · 还剩 2 天征答</div></div>
+<div class="qcard"><div class="q-t">待复核：秋裤起静电是因为纯棉含量低</div><div class="q-a">投稿附了成分表照片，缺测量条件……</div><div class="q-m"><span class="badge t">待复核</span>需要 2 名复核人 · 已确认 1</div></div>
+<div class="qcard"><div class="q-t">试行中：生抽和老抽的区别只在颜色</div><div class="q-m"><span class="badge t">试行中</span>已有 1 条反例待裁定</div></div>
+</div>
+<div class="p-tab"><span>手册</span><span>提问</span><span class="on">复核台</span><span>我的</span></div>
+</div>
+<div class="cap">④ 复核台 · 押信用确认</div>
+</div>
+
+<div>
+<div class="phone">
+<div class="p-head"><div class="p-title">我的</div><div class="p-cap">高举 · 创作者</div></div>
+<div class="p-body">
+<div class="stat"><div class="statbox"><div class="statnum">128</div><div class="statlab">信用点</div></div><div class="statbox"><div class="statnum">36</div><div class="statlab">贡献积分</div></div><div class="statbox"><div class="statnum">3</div><div class="statlab">被收录</div></div></div>
+<div class="list"><div>我的问题（2）</div><div>我的答案（3）</div><div>我复核过的（5）</div><div>改口记录（0）</div></div>
+<div class="list"><div>本月激励池：待网站产生收益后开启</div><div>分配规则：见《不烧心白皮书》第六条</div></div>
+<div class="note">信用决定你的额度与复核资格；积分对应后期分红。两本账都公开可查。</div>
+</div>
+<div class="p-tab"><span>手册</span><span>提问</span><span>复核台</span><span class="on">我的</span></div>
+</div>
+<div class="cap">⑤ 我的 · 信用与积分两本账</div>
+</div>
+
+</div>
+</body>
+</html>
